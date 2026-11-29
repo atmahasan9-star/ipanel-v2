@@ -1,0 +1,12 @@
+{
+  "name": "ipanel-railway-v5",
+  "version": "5.0.0",
+  "description": "iOS-Styled All-in-One Multi-Protocol & Multi-Transport Proxy Panel for Railway with Cloudflare Worker Region Switcher",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
